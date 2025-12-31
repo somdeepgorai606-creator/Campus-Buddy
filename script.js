@@ -1,4 +1,4 @@
-const API_KEY = "AIzaSyDa7CQZYnvqXv-4aGD87G5ZW0nkoquPsig";
+const API_KEY = "AIzaSyDYUYHnZ1WrlAkncgI_mwgX2UGI4UFCprA";
 
 
 async function askAI() {
@@ -93,3 +93,4 @@ window.onload = function () {
     const answerBox = document.getElementById("answer");
     answerBox.innerText = "👋 Welcome to Campus Study Buddy!\nAsk me anything about studies or campus life.";
 };
+
